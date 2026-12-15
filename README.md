@@ -30,16 +30,16 @@ Product and category data are served locally through JSON Server, making this a 
 
 ## Screenshots
 
-The repository includes screenshots of the main shopping flow:
+A look at the main shopping experience, from product discovery to checkout.
 
 | Screen | Preview |
 | --- | --- |
-| Homepage | `screenshots/homepage.png` |
-| Product catalogue | `screenshots/product-catalog.png` |
-| Product details | `screenshots/product-details.png` |
-| Search results | `screenshots/search-results.png` |
-| Shopping cart | `screenshots/shopping-cart.png` |
-| Checkout | `screenshots/checkout.png` |
+| Homepage | ![E-commerce homepage](screenshots/homepage.png) |
+| Product catalogue | ![Product catalogue](screenshots/product-catalog.png) |
+| Product details | ![Product details](screenshots/product-details.png) |
+| Search results | ![Product search results](screenshots/search-results.png) |
+| Shopping cart | ![Shopping cart](screenshots/shopping-cart.png) |
+| Checkout | ![Checkout interface](screenshots/checkout.png) |
 
 ## Application Structure
 
